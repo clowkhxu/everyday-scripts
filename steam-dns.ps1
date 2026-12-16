@@ -1,6 +1,6 @@
 # 1. Tu dong xin quyen Administrator neu chua co
 if (-not ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
-    $scriptUrl = "https://LINK_RAW_CUA_BAN"
+    $scriptUrl = "https://raw.githubusercontent.com/clowkhxu/everyday-scripts/refs/heads/main/steam-dns.ps1"
     Start-Process powershell -ArgumentList "-NoProfile -ExecutionPolicy Bypass -Command `"irm '$scriptUrl' | iex`"" -Verb RunAs
     exit
 }
